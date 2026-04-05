@@ -1,0 +1,5 @@
+# wget https://download.pytorch.org/whl/cpu/torch-2.5.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
+# wget https://gitee.com/ascend/pytorch/releases/download/v7.1.0.2-pytorch2.5.1/torch_npu-2.5.1.post3-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
+
+# pip3 install torch-2.5.1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
+# pip3 install torch_npu-2.5.1.post3-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
